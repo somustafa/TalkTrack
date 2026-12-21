@@ -1,0 +1,8 @@
+streamlit
+sentence-transformers
+faiss-cpu
+rank_bm25
+pandas
+pyarrow
+numpy
+huggingface_hub
