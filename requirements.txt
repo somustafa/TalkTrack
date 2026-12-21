@@ -6,3 +6,4 @@ pandas
 pyarrow
 numpy
 huggingface_hub
+google-genai
