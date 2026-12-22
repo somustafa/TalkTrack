@@ -1,11 +1,11 @@
-# 🎧 TalkTrack
+#  TalkTrack
 
 **Find a song or a podcast moment from whatever you remember about it.**
 
 TalkTrack is a Retrieval-Augmented Generation (RAG) search app with two modes:
 
-- 🎵 **Song search.** Describe a song in your own words: its story, mood, genre, era, or a few lyrics you remember. TalkTrack finds it in about 15,000 popular songs and explains why it matches.
-- 🎙️ **Podcast search.** Search podcast transcripts by topic and jump to the part where it is discussed.
+-  **Song search.** Describe a song in your own words: its story, mood, genre, era, or a few lyrics you remember. TalkTrack finds it in about 15,000 popular songs and explains why it matches.
+-  **Podcast search.** Search podcast transcripts by topic and jump to the part where it is discussed.
 
 Queries can be written in any language. Gemini translates and structures them before the search runs.
 
@@ -13,12 +13,12 @@ Queries can be written in any language. Gemini translates and structures them be
 "70s rock song, a man tells his mother he killed someone"
         ↓
 1. Bohemian Rhapsody — Queen (rock · 1975)
-   🤖 "This is most likely Bohemian Rhapsody: the narrator confesses to his mother..."
+    "This is most likely Bohemian Rhapsody: the narrator confesses to his mother..."
 ```
 
 ---
 
-## ✨ Features
+##  Features
 
 | | |
 |---|---|
@@ -31,7 +31,7 @@ Queries can be written in any language. Gemini translates and structures them be
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
             ┌──────────────── Offline (Google Colab, GPU) ────────────────┐
@@ -63,7 +63,7 @@ The heavy work (downloading 9 GB of lyrics and computing about 132,000 embedding
 
 ---
 
-## 📁 Project structure
+##  Project structure
 
 ```
 TalkTrack/
@@ -80,7 +80,7 @@ TalkTrack/
 
 ---
 
-## 📊 Data
+##  Data
 
 | | Source | What we use |
 |---|---|---|
@@ -91,7 +91,7 @@ Lyrics are copyrighted, so the processed data lives in a **private** Hugging Fac
 
 ---
 
-## 🧠 Models
+##  Models
 
 | Model | Used for |
 |---|---|
@@ -102,7 +102,7 @@ Lyrics are copyrighted, so the processed data lives in a **private** Hugging Fac
 
 ---
 
-## 🚀 Getting started
+##  Getting started
 
 ### 1. Install
 
@@ -137,7 +137,7 @@ Run the notebooks in `notebooks/` on Google Colab with a **T4 GPU**. Store keys 
 
 ---
 
-## 🔍 Example queries
+##  Example queries
 
 | Type | Query |
 |---|---|
@@ -151,13 +151,13 @@ Tip: put lyrics you remember exactly in "double quotes" to trigger exact phrase 
 
 ---
 
-## 🛠️ Tech stack
+##  Tech stack
 
 Python · Streamlit · sentence-transformers · FAISS · rank-bm25 · pandas · Hugging Face Hub · Google Gemini API · Google Colab
 
 ---
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [ ] Deploy to Hugging Face Spaces (Docker) for a public link
 - [ ] Quantitative evaluation (Hit@k, MRR) on a labelled query set
